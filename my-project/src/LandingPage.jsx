@@ -34,7 +34,7 @@ const LandingPage = () => {
           <div className="flex justify-between items-center">
             <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.8 }}>
               <h1 className={`text-xl sm:text-2xl md:text-3xl font-extrabold tracking-tighter uppercase transition-colors duration-500 ${isScrolled ? 'text-slate-900' : 'text-white drop-shadow-md'}`}>
-                Melbourne <span className="text-amber-500">Concreting</span>
+                Melbourne <span className="text-amber-500">Concreting Co</span>
               </h1>
             </motion.div>
             
